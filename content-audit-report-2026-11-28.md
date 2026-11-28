@@ -1,8 +1,8 @@
 # Avenqora Vortax — Content, SEO, AEO and E-E-A-T Audit
 **Audit and publication date:** 28 November 2026  
 **Repository:** `mjalaldin87-maker/avenqora-vortax`  
-**Branch:** `publish-2026-11-28-audit-content`  
-**Scope:** Published article inventory, topic overlap, the three new articles, category archives, homepage latest guides, sitemap, robots.txt, search-index behavior, article metadata, structured data and visible editorial-trust pages.
+**Latest publication branch:** `publish-2026-11-28-four-student-lessons` (the three category articles were merged earlier on 28 November)  
+**Scope:** Published article inventory, topic overlap, three new category articles, four new Student Hub lessons, Student Hub listings, category archives, homepage latest guides, sitemap, robots.txt, search-index behavior, metadata, structured data and visible editorial-trust pages.
 
 ## 1. Current content inventory
 
@@ -12,10 +12,10 @@
 | Cybersecurity | 21 | 1 | 22 |
 | B2B Solutions | 21 | 1 | 22 |
 | **Editorial articles** | **63** | **3** | **66** |
-| Student Hub lessons | 48 | 0 | 48 |
-| **Articles + lessons** | **111** | **3** | **114** |
+| Student Hub lessons | 48 | 4 | 52 |
+| **Articles + lessons** | **111** | **7** | **118** |
 
-The XML sitemap contains **126 unique URLs** after this update: 66 editorial articles, 48 Student Hub lessons and 12 other site pages. No duplicate sitemap URLs were found.
+The XML sitemap contains **130 unique URLs** after the 28 November updates: 66 editorial articles, 52 Student Hub lessons and 12 other site pages. No duplicate sitemap URLs were found.
 
 ## 2. Topic inventory and overlap assessment
 
@@ -45,11 +45,13 @@ This guide covers limited evaluation scope, measurable acceptance criteria, stak
 - Added the three 28 November articles above. Each has one H1, a unique title and meta description, canonical URL, `index, follow`, Article JSON-LD, publication and modification dates, a descriptive image alt attribute, FAQs, practical checklists, source links and related internal links.
 - Updated all three category archives to display **22 articles available**.
 - Updated each archive's CollectionPage/ItemList structured data to 22 entries and added the 22nd article card.
-- Updated the homepage's latest-guides section to the 28 November articles.
-- Added the three canonical article URLs to `sitemap.xml`; refreshed the homepage and category archive last-modified dates.
+- Updated the homepage's latest-guides section to the 28 November category articles.
+- Added four new beginner Student Hub lessons (one each in Technology, Cybersecurity, Business and Digital Skills), increasing each subject from 12 to 13 lessons.
+- Updated the Student Hub landing page's visible lesson cards and CollectionPage/ItemList structured data from 48 to 52 entries.
+- Added the three canonical article URLs and four new lesson URLs to `sitemap.xml`; refreshed the homepage and category archive last-modified dates.
 - Confirmed that `robots.txt` allows crawling and references the sitemap.
-- The site search reads its content URLs from the XML sitemap, so the three new pages are included through the sitemap-driven indexing flow; no hard-coded search catalogue needed to be edited.
-- Existing article bodies, publication dates and Student Hub lessons were left unchanged.
+- The site search reads its content URLs from the XML sitemap, so all seven new pages from 28 November are included through the sitemap-driven indexing flow; no hard-coded search catalogue needed to be edited.
+- Existing editorial article bodies and original publication dates were left unchanged. The four new Student Hub lessons are listed below; the earlier 48 lessons were not changed.
 
 ## 4. SEO technical review
 
@@ -107,3 +109,33 @@ The following require external performance or account data and are not inferred 
 - Search-engine indexing or ranking outcomes after publication.
 
 **Audit conclusion:** The site now has 66 editorial articles across three focused categories and 48 Student Hub lessons. The technical SEO foundations and editorial transparency are in place, with the three category-count mismatches corrected. The most important remaining proof points are external: Search Console data, Core Web Vitals, backlinks, real expert contributions and production crawl/indexing checks.
+
+## 8. Student Hub publication addendum — 28 November 2026
+
+Four new beginner lessons were added, one to each Student Hub learning area:
+
+| Learning area | New lesson | URL |
+|---|---|---|
+| Technology | Cloud Computing Fundamentals: Service Models, Deployment and Shared Responsibility | `technology-lesson-13.html` |
+| Cybersecurity | Software Updates and Security Patches: A Student's Safe Update Routine | `cybersecurity-lesson-13.html` |
+| Business | Customer Segmentation for Small Businesses: Build Useful Customer Groups | `business-lesson-13.html` |
+| Digital Skills | Assistive Technology for Digital Study: Captions, Screen Readers and Voice Tools | `digital-skills-lesson-13.html` |
+
+Each lesson includes a direct introductory answer, structured explanatory sections, a practical checklist or task, FAQs, related internal lessons, authoritative further-reading links, a canonical URL, unique title and description, index-follow directives, one H1, Open Graph/Twitter metadata and LearningResource JSON-LD. All four are dated 28 November 2026 and attributed to the site's Editorial Desk; no unsupported personal credentials, product testing or independent expert review are claimed.
+
+### Topic distinction
+
+- **Technology:** Explains SaaS, PaaS and IaaS service models, deployment choices and the customer/provider responsibility boundary.
+- **Cybersecurity:** Covers trusted update sources, patch routines, end-of-support software and update verification; it complements existing safe-browsing and malware lessons.
+- **Business:** Teaches evidence-based customer grouping and how to test relevant offers; it is separate from lead generation and marketing fundamentals.
+- **Digital Skills:** Introduces captions, screen readers, magnification and speech tools, extending the previous accessible-document lesson.
+
+### Publication and technical checks
+
+- Student Hub visible lesson cards: **52** (13 in each of four learning areas).
+- Student Hub CollectionPage/ItemList structured data: **52** items, sequential positions 1–52.
+- XML sitemap: **130 unique URLs** — 66 editorial articles, 52 Student Hub lessons and 12 other site pages.
+- Search catalogue is sitemap-driven; all four new lesson URLs are included through the updated sitemap.
+- Earlier 48 Student Hub lesson files and existing editorial article bodies were not edited in this addendum.
+
+Repository checks confirm the files, links and metadata in the branch. They do not by themselves prove search indexing or public custom-domain cache availability.
