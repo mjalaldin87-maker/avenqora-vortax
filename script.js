@@ -1,6 +1,17 @@
 const siteRoot = new URL(".", document.currentScript.src);
 
 document.addEventListener("DOMContentLoaded", () => {
+  // Provide keyboard and screen-reader users with a direct route past repeated navigation.
+  const mainContent = document.querySelector("main");
+  if (mainContent && !document.querySelector(".av-skip-link")) {
+    if (!mainContent.id) mainContent.id = "av-main-content";
+    if (!mainContent.hasAttribute("tabindex")) mainContent.setAttribute("tabindex", "-1");
+    const skipLink = document.createElement("a");
+    skipLink.className = "av-skip-link";
+    skipLink.href = `#${mainContent.id}`;
+    skipLink.textContent = "Skip to main content";
+    document.body.prepend(skipLink);
+  }
   // Site-wide translation helper. It opens Google's website-translation view
   // for the current URL, so it also works for future pages using this shared script.
   // This avoids embedding a third-party free widget whose terms may restrict commercial use.
