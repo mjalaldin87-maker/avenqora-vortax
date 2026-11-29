@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SQL Joins for Beginners: Combine Customer and Order Data | Avenqora Vortax</title>
+<meta name="description" content="Learn INNER JOIN and LEFT JOIN with a simple online-shop example, sample tables, working SQL queries and practice questions.">
+<meta name="robots" content="index, follow"><meta name="author" content="Avenqora Vortax Editorial Desk">
+<link rel="canonical" href="https://avenqoravortax.com/student-hub/technology/technology-lesson-14.html">
+<meta property="og:type" content="article"><meta property="og:title" content="SQL Joins for Beginners: Combine Customer and Order Data | Avenqora Vortax"><meta property="og:description" content="Learn INNER JOIN and LEFT JOIN with a simple online-shop example, sample tables, working SQL queries and practice questions."><meta property="og:url" content="https://avenqoravortax.com/student-hub/technology/technology-lesson-14.html">
+<meta property="og:image" content="https://images.unsplash.com/photo-1555949963-ff9fe0c870eb?auto=format&fit=crop&w=1400&q=85"><meta property="og:site_name" content="Avenqora Vortax">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="SQL Joins for Beginners: Combine Customer and Order Data | Avenqora Vortax"><meta name="twitter:description" content="Learn INNER JOIN and LEFT JOIN with a simple online-shop example, sample tables, working SQL queries and practice questions."><meta name="twitter:image" content="https://images.unsplash.com/photo-1555949963-ff9fe0c870eb?auto=format&fit=crop&w=1400&q=85">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"SQL Joins for Beginners: Combine Customer and Order Data","description":"Learn INNER JOIN and LEFT JOIN with a simple online-shop example, sample tables, working SQL queries and practice questions.","url":"https://avenqoravortax.com/student-hub/technology/technology-lesson-14.html","image":"https://images.unsplash.com/photo-1555949963-ff9fe0c870eb?auto=format&fit=crop&w=1400&q=85","learningResourceType":"Lesson","educationalLevel":"Beginner","inLanguage":"en","isAccessibleForFree":true,"dateCreated":"2026-11-29","dateModified":"2026-11-29","timeRequired":"PT35M","author":{"@type":"Organization","name":"Avenqora Vortax Editorial Desk","url":"https://avenqoravortax.com/team.html"},"publisher":{"@type":"Organization","name":"Avenqora Vortax","url":"https://avenqoravortax.com/"},"teaches":["SQL INNER JOIN","SQL LEFT JOIN","relational database queries","one-to-many relationships"]}</script>
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+<header class="site-header"><div class="container header-inner"><a class="site-logo" href="../../index.html">Avenqora Vortax</a>
+<button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" data-menu-button>☰</button>
+<nav class="main-nav" aria-label="Main navigation" data-navigation><a href="../../index.html">Home</a><a href="../../tech-saas.html">Tech &amp; SaaS</a><a href="../../cybersecurity.html">Cybersecurity</a><a href="../../b2b.html">B2B Solutions</a><a href="../../student-hub.html">Student Hub</a><a href="../../search.html">Search</a></nav></div></header>
+<main><article><section class="article-hero"><div class="container article-hero-content"><span class="eyebrow">Student Hub · Technology</span><h1>SQL Joins for Beginners: Combine Customer and Order Data</h1><p class="article-intro">Learn how to connect related database tables using INNER JOIN and LEFT JOIN. A simple online-shop example shows how customer and order records fit together, why rows repeat and how NULL values appear.</p><div class="article-meta"><span>Prepared by <a href="../../team.html">Avenqora Vortax Editorial Desk</a></span><time datetime="2026-11-29">November 29, 2026</time><span>Beginner lesson · 35-minute lesson</span></div><a href="../../student-hub.html#technology">Back to Student Hub lessons</a></div></section><section class="section article-section"><div class="container article-layout"><div class="article-main"><figure class="article-feature-figure"><img class="article-feature-image" src="https://images.unsplash.com/photo-1555949963-ff9fe0c870eb?auto=format&fit=crop&w=1400&q=85" alt="Code editor displaying a database query as a student learns SQL joins" loading="lazy" decoding="async"><figcaption>Code editor displaying a database query as a student learns SQL joins. Image served externally; Avenqora Vortax does not host the image file.</figcaption></figure><div class="article-content">
+<p><strong>An SQL JOIN combines related rows from two or more tables using a matching column.</strong> A shop may store customer details in one table and purchases in another. A join lets a student view the customer name beside each order without copying the same customer details into every order row.</p>
+<h2>Start with two related tables</h2>
+<p>Imagine a small online shop. Its <code>customers</code> table has one row per customer. Its <code>orders</code> table has one row per order and stores the customer ID that placed it.</p>
+<table><thead><tr><th>Customer ID</th><th>Name</th></tr></thead><tbody><tr><td>1</td><td>Amina</td></tr><tr><td>2</td><td>Bilal</td></tr><tr><td>3</td><td>Grace</td></tr></tbody></table>
+<table><thead><tr><th>Order ID</th><th>Customer ID</th><th>Amount</th></tr></thead><tbody><tr><td>501</td><td>1</td><td>45.00</td></tr><tr><td>502</td><td>1</td><td>30.00</td></tr><tr><td>503</td><td>3</td><td>65.00</td></tr></tbody></table>
+<p>The shared field is <code>customer_id</code>. In a relational design, the customer ID in the orders table normally refers to a customer record. This relationship lets the database connect a purchase with the person who made it.</p>
+<h2>Use INNER JOIN when you need matching rows</h2>
+<p>An <code>INNER JOIN</code> returns rows where the join condition matches in both tables. For the shop, it returns each order with the name of the customer who placed it.</p>
+<pre><code>SELECT orders.order_id, customers.name, orders.amount
+FROM orders
+INNER JOIN customers
+  ON orders.customer_id = customers.customer_id;</code></pre>
+<p>The result contains three rows: order 501 for Amina, order 502 for Amina and order 503 for Grace. Bilal does not appear because there is no matching order for Bilal in the sample data.</p>
+<p>Amina appears twice. This is not an error: one customer can place several orders. The join returns a row for each matching pair, so a one-to-many relationship naturally repeats the customer details.</p>
+<h2>Use LEFT JOIN when every row from the first table matters</h2>
+<p>A <code>LEFT JOIN</code> keeps every row from the table written on the left and adds matching columns from the right table. If there is no match, the right-side columns contain <code>NULL</code>.</p>
+<pre><code>SELECT customers.customer_id, customers.name, orders.order_id, orders.amount
+FROM customers
+LEFT JOIN orders
+  ON customers.customer_id = orders.customer_id;</code></pre>
+<p>This query returns Amina twice, Grace once and Bilal once with an empty order result represented by <code>NULL</code>. That makes a left join useful when a shop wants to find customers who have not bought anything yet, or when a school wants a list of all students whether or not they submitted an assignment.</p>
+<h2>Understand the difference in plain language</h2>
+<ul><li><strong>INNER JOIN:</strong> show only records that match on both sides.</li><li><strong>LEFT JOIN:</strong> keep all records from the left table, even when the right side has no match.</li></ul>
+<p>The order of the tables matters for a LEFT JOIN. Switching which table appears after <code>FROM</code> changes which table's rows are always kept.</p>
+<h2>Use aliases to make a query easier to read</h2>
+<p>Aliases provide shorter table names. This query means the same thing as the first INNER JOIN example:</p>
+<pre><code>SELECT o.order_id, c.name, o.amount
+FROM orders AS o
+JOIN customers AS c
+  ON o.customer_id = c.customer_id;</code></pre>
+<p>In many SQL systems, <code>JOIN</code> without a type means <code>INNER JOIN</code>. Use the explicit form while learning so the purpose is clear. SQL dialects can differ in small details, so check the documentation for the database used in your class or project.</p>
+<h2>Common beginner mistakes</h2>
+<ul><li><strong>Forgetting the ON condition:</strong> the query can create a Cartesian product and return far too many rows.</li><li><strong>Joining the wrong columns:</strong> names can repeat or change. Use the matching identifier.</li><li><strong>Assuming one customer means one order:</strong> one-to-many relationships create repeated customer rows.</li><li><strong>Filtering away NULL rows:</strong> a condition on the right-hand table in WHERE can remove unmatched rows from a LEFT JOIN.</li><li><strong>Using SELECT * everywhere:</strong> choose the columns needed and qualify duplicate column names.</li></ul>
+<h2>Worked example: find customers with no orders</h2>
+<pre><code>SELECT c.customer_id, c.name
+FROM customers AS c
+LEFT JOIN orders AS o
+  ON c.customer_id = o.customer_id
+WHERE o.order_id IS NULL;</code></pre>
+<p>With the sample data, Bilal is returned. This pattern can identify missing relationships, such as students without a submission or subscribers without a recorded payment.</p>
+<h2>Practice task</h2>
+<p>Using the sample tables, write one query that returns every customer with matching orders, then another that keeps all customers even if they have no order. Explain why Amina appears twice and Bilal appears with NULL in the second result. Add a second order for Grace and predict how the result will change before running the query.</p>
+<h2>Quick knowledge check</h2><h3>What does INNER JOIN return?</h3><p>Only rows that satisfy the join condition on both sides.</p><h3>What does LEFT JOIN preserve?</h3><p>Every row from the left table, including rows without a match on the right.</p><h3>Why might a customer appear more than once?</h3><p>One customer can have multiple related order rows. The join returns one result for each matching relationship.</p><h3>What does NULL mean in a LEFT JOIN result?</h3><p>No matching right-side row was found; it does not mean the value is zero.</p>
+<h2>Key takeaway</h2><p>Use a join to combine related information without duplicating the underlying data. INNER JOIN keeps matches; LEFT JOIN keeps every row from the left table. Always join on the correct key and consider whether the relationship is one-to-one or one-to-many.</p></div></div></div></section><section class="section section-soft"><div class="container"><div class="article-content"><h2>Related lessons and practical guides</h2><p>Continue learning with these connected resources:</p><ul><li><a href="technology-lesson-4.html">Database Fundamentals: Tables, Keys and Queries</a> — review primary and foreign keys.</li><li><a href="technology-lesson-3.html">How APIs Work: Requests, Responses and Real-World Uses</a> — see how applications retrieve data.</li><li><a href="technology-lesson-12.html">Software Testing Fundamentals</a> — practise checking query results with test cases.</li></ul><h2>Further reading</h2><ul><li><a href="https://learn.microsoft.com/en-us/training/modules/query-multiple-tables-with-joins/" target="_blank" rel="noopener noreferrer">Microsoft Learn: Combine Multiple Tables with JOINs in T-SQL</a> — beginner module for inner and outer joins.</li><li><a href="https://www.postgresql.org/docs/current/tutorial-join.html" target="_blank" rel="noopener noreferrer">PostgreSQL Documentation: Joins Between Tables</a> — SQL join syntax and examples.</li></ul></div></div></section></article></main><script src="../../script.js" defer></script></body></html>
