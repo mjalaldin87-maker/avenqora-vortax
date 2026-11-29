@@ -1,3 +1,5 @@
+const siteRoot = new URL(".", document.currentScript.src);
+
 document.addEventListener("DOMContentLoaded", () => {
   // Site-wide translation helper. It opens Google's website-translation view
   // for the current URL, so it also works for future pages using this shared script.
@@ -178,4 +180,31 @@ document.addEventListener("DOMContentLoaded", () => {
       element.addEventListener("pointerleave", () => ring.classList.remove("is-hovering"));
     });
   }
+
+  // Add a consistent, non-intrusive next step to editorial articles and lessons.
+  // This supplements existing content without rewriting it or changing publication dates.
+  const articleMain = document.querySelector(".article-main");
+  const articleContent = articleMain?.querySelector(".article-content");
+  if (articleMain && articleContent && !articleMain.querySelector(".av-next-step")) {
+    const sectionLink = document.querySelector(".article-hero-content > a");
+    const sectionHref = sectionLink?.getAttribute("href") || "index.html";
+    const panel = document.createElement("aside");
+    panel.className = "av-next-step";
+    panel.setAttribute("aria-label", "Continue exploring Avenqora Vortax");
+    const heading = document.createElement("h2");
+    heading.textContent = "Continue exploring";
+    const description = document.createElement("p");
+    description.textContent = "Go deeper into this topic, build a related skill or contact the editorial team with a correction or question.";
+    const links = document.createElement("div");
+    links.className = "av-next-step-links";
+    [[sectionHref, "Explore this section"], [new URL("student-hub.html", siteRoot).href, "Continue learning"], [new URL("contact.html", siteRoot).href, "Contact editorial"]].forEach(([href, label]) => {
+      const link = document.createElement("a");
+      link.href = href;
+      link.textContent = label;
+      links.appendChild(link);
+    });
+    panel.append(heading, description, links);
+    articleContent.insertAdjacentElement("afterend", panel);
+  }
+
 });
