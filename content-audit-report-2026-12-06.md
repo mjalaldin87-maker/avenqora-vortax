@@ -28,7 +28,7 @@ The sitemap contains 139 unique URLs after publication: 25 Tech & SaaS articles,
 - **Tech archive consistency:** the visible article count and ItemList structured data are updated from 24 to 25, with article #25 added as position 25.
 - **Sitemap and discovery:** the new canonical URL is in the sitemap. Homepage and Tech archive last-modified values are advanced to 6 December 2026; older article and lesson publication dates remain unchanged.
 - **Search behavior:** `search.js` currently builds its index by fetching every eligible HTML URL from the sitemap in groups of five, then extracts page titles, descriptions and text in the browser. This avoids a hard-coded list but can delay search readiness on slow connections or as the library grows. A lightweight pre-generated search index is a sensible future performance improvement.
-- **Public/repository consistency:** article #24 was directly accessible on the public domain, but the public homepage still showed the 29 November featured module and the public Tech archive showed 23 articles in the web check, while the repository already held the 1 December homepage update and 24-article archive. This is a live-display/cache or publication-propagation inconsistency; the exact cause has not been established. Recheck the public homepage and archive after the current Pages deployment.
+- **Public/repository consistency:** before this release, the public homepage showed the 1 December featured module and the public Tech archive showed 24 articles, while the repository contained the new 6 December updates. After PR #29 was merged, the GitHub Pages build and deploy jobs both completed successfully (workflow run 47767265897). A subsequent public-domain check still returned the 1 December homepage and 24-article archive; the new article URL could not be independently opened by the web reader. This repository/deployment/public-display inconsistency remains unresolved. Browser or CDN caching and publication propagation are possible explanations, but the exact cause has not been established. Do not assume all visitors can already see the update.
 - **Legacy content:** no old article or lesson publication date was edited. A complete factual and source audit across all legacy pages remains separate work.
 
 ## 4. New article
@@ -52,7 +52,7 @@ Primary source material includes AWS Well-Architected recovery-objective and bac
 1. Replace the browser-side full-page search crawl with a generated, compact search index so search can become ready faster on slower connections.
 2. Run an external performance test for mobile Core Web Vitals and image/font loading; no performance score is inferred from this repository audit.
 3. Continue the line-by-line source and factual review of older articles, prioritizing pages with technical or regulatory claims.
-4. Reconcile the public custom-domain homepage and Tech archive with the successful repository deployment before assuming every visitor sees the latest version.
+4. Investigate why the public custom-domain homepage and Tech archive still appear stale after a successful Pages deployment; verify from a normal browser and the Pages origin before assuming every visitor sees the latest version.
 
 ## 7. Date integrity
 Article #25 uses the actual publication date, 6 December 2026. Existing pages retain their original visible dates, structured publication dates and sitemap last-modified values unless genuinely updated in this release.
