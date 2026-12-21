@@ -1,0 +1,35 @@
+# Avenqora Vortax
+
+> Avenqora Vortax is an independent educational publication covering technology, SaaS, cybersecurity, B2B operations and practical learning for students and professionals.
+
+## Main sections
+
+- [Home](https://avenqoravortax.com/): Overview of the publication and recent guides.
+- [Tech & SaaS](https://avenqoravortax.com/tech-saas.html): Software, SaaS operations, APIs, cloud platforms and digital technology.
+- [Cybersecurity](https://avenqoravortax.com/cybersecurity.html): Security practices, risk management, data protection and safe technology use.
+- [B2B Solutions](https://avenqoravortax.com/b2b.html): Business operations, commercial processes, customer management and B2B workflows.
+- [Student Hub](https://avenqoravortax.com/student-hub.html): Introductory lessons in technology, cybersecurity, business and digital skills.
+- [Search](https://avenqoravortax.com/search.html): Search published articles and lessons.
+
+## Editorial information
+
+- [About](https://avenqoravortax.com/about.html): Publication purpose and ownership.
+- [Team](https://avenqoravortax.com/team.html): Owner and editorial desk information. "Avenqora Vortax Editorial Desk" is a publication label, not a separate named individual.
+- [Editorial Policy](https://avenqoravortax.com/editorial-policy.html): Editorial standards, corrections and transparency.
+- [Research Methodology](https://avenqoravortax.com/research-methodology.html): Research, source selection and AI-assisted editorial workflow disclosures.
+- [Contact](https://avenqoravortax.com/contact.html): Contact the publication and submit corrections.
+
+## Content notes
+
+- Articles and lessons are educational resources, not individualized professional, legal, financial or security advice.
+- Examples identified as illustrative are not real customer case studies or claims of first-hand testing.
+- The publication may use AI-assisted tools for research organization, drafting or editing; tools are not treated as authoritative sources and factual claims require verification.
+- Source lists are provided so readers can review the cited material; source inclusion does not imply endorsement by the cited publisher.
+
+## Sitemap
+
+- https://avenqoravortax.com/sitemap.xml
+
+## Robots
+
+- https://avenqoravortax.com/robots.txt
