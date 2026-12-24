@@ -519,3 +519,38 @@ html:not([data-theme="light"]) .av-skip-link{background:#f8f6ef;color:#222a33}
   html:not([data-theme="light"]) .main-nav{background:rgba(29,45,63,.99)}
   html:not([data-theme="light"]) .site-nav .nav-links{background:rgba(29,45,63,.99)}
 }
+
+
+/* Language selector contrast: keep the control and native dropdown readable in both themes */
+.av-language-control .av-language-label{color:var(--text-secondary)}
+.av-language-control select{
+  color-scheme:dark;
+  color:#f4f6f8;
+  background-color:#26394d;
+  border-color:rgba(208,220,233,.34);
+  opacity:1;
+  -webkit-text-fill-color:#f4f6f8;
+}
+.av-language-control select:focus{
+  outline:2px solid rgba(215,181,109,.78);
+  outline-offset:2px;
+  border-color:#d7b56d;
+}
+.av-language-control select option,
+.av-language-control select optgroup{
+  color:#f4f6f8;
+  background-color:#26394d;
+}
+html[data-theme="light"] .av-language-control .av-language-label{color:#485568}
+html[data-theme="light"] .av-language-control select{
+  color-scheme:light;
+  color:#202b39;
+  background-color:#fff;
+  border-color:#9aa8b8;
+  -webkit-text-fill-color:#202b39;
+}
+html[data-theme="light"] .av-language-control select option,
+html[data-theme="light"] .av-language-control select optgroup{
+  color:#202b39;
+  background-color:#fff;
+}
