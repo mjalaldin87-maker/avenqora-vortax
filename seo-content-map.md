@@ -1,8 +1,8 @@
 # Avenqora Vortax — Existing Content Keyword Map
 
-Last reviewed: 24 November 2026
+Last reviewed: 25 December 2026
 
-This is the current editorial planning document for **101 published content pages**: the original 66-page baseline plus seven pages published on each of 17, 18, 19, 20 and 24 November 2026. Each page has one primary search intent to protect; supporting phrases are topical variations and question themes, not claims of search volume. Do not add keywords mechanically or repeat them unnaturally. Check Search Console query-to-page data before changing a page's target.
+This is a **selective SEO keyword map**, not the complete live-site inventory. Some legacy rows cover only an earlier subset of articles and lessons; use [sitemap.xml](https://avenqoravortax.com/sitemap.xml) as the source of truth for all published URLs. As of 25 December 2026, the site contains 81 editorial articles and 64 Student Hub lessons (145 content pages). Each mapped page has one primary search intent to protect; supporting phrases are topical variations, not claims of search volume. Do not add keywords mechanically. Check Search Console query-to-page data before changing a page's target.
 
 ## Tech & SaaS publication
 
@@ -22,6 +22,7 @@ This is the current editorial planning document for **101 published content page
 | [SaaS SLA](articles/tech/tech-article-12.html) | SaaS SLA | uptime commitment; SLA exclusions; support response; service credits |
 | [Data portability](articles/tech/tech-article-13.html) | SaaS data portability | SaaS data export; vendor exit plan; vendor lock-in; migration readiness |
 | [Observability](articles/tech/tech-article-14.html) | SaaS observability | metrics logs traces; distributed tracing; service health; alerting |
+| [Free vs paid digital tools](articles/tech/tech-article-29.html) | free vs paid digital tools | software selection; free software plans; usage limits; privacy; media licensing; total cost |
 
 ## Cybersecurity publication
 
