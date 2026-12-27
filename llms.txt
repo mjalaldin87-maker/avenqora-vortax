@@ -11,6 +11,18 @@
 - [Student Hub](https://avenqoravortax.com/student-hub.html): Introductory lessons in technology, cybersecurity, business and digital skills.
 - [Search](https://avenqoravortax.com/search.html): Search published articles and lessons.
 
+## Recent additions — 27 December 2026
+
+- [SaaS Release Management](https://avenqoravortax.com/articles/tech/tech-article-30.html): Release readiness, staged rollout, rollback criteria and customer communication.
+- [Endpoint Security for Small Businesses](https://avenqoravortax.com/articles/cybersecurity/cyber-article-27.html): Device inventory, endpoint detection and response, and alert triage.
+- [B2B Customer Data Migration](https://avenqoravortax.com/articles/b2b/b2b-article-27.html): Field mapping, migration validation, cutover and sign-off.
+- [Software Development Life Cycle](https://avenqoravortax.com/student-hub/technology/technology-lesson-17.html): A beginner's guide to planning, building, testing and maintaining software.
+- [Device Encryption for Students](https://avenqoravortax.com/student-hub/cybersecurity/cybersecurity-lesson-17.html): Full-disk encryption and safe recovery-key handling.
+- [Business Budgeting Basics](https://avenqoravortax.com/student-hub/business/business-lesson-17.html): Planning costs and comparing budget with actual results.
+- [Cloud File Sharing for Students](https://avenqoravortax.com/student-hub/digital-skills/digital-skills-lesson-17.html): Permissions, link audiences and version history.
+
+The repository sitemap lists 84 editorial articles and 68 Student Hub lessons (152 content pages) as of this update.
+
 ## Editorial information
 
 - [About](https://avenqoravortax.com/about.html): Publication purpose and ownership.
