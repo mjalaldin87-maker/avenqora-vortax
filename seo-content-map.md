@@ -1,8 +1,8 @@
 # Avenqora Vortax — Existing Content Keyword Map
 
-Last reviewed: 25 December 2026
+Last reviewed: 27 December 2026
 
-This is a **selective SEO keyword map**, not the complete live-site inventory. Some legacy rows cover only an earlier subset of articles and lessons; use [sitemap.xml](https://avenqoravortax.com/sitemap.xml) as the source of truth for all published URLs. As of 25 December 2026, the site contains 81 editorial articles and 64 Student Hub lessons (145 content pages). Each mapped page has one primary search intent to protect; supporting phrases are topical variations, not claims of search volume. Do not add keywords mechanically. Check Search Console query-to-page data before changing a page's target.
+This is a **selective SEO keyword map**, not the complete live-site inventory. Some legacy rows cover only an earlier subset of articles and lessons; use [sitemap.xml](https://avenqoravortax.com/sitemap.xml) as the source of truth for all published URLs. As of 27 December 2026, the site contains 84 editorial articles and 68 Student Hub lessons (152 content pages). Each mapped page has one primary search intent to protect; supporting phrases are topical variations, not claims of search volume. Do not add keywords mechanically. Check Search Console query-to-page data before changing a page's target.
 
 ## Tech & SaaS publication
 
@@ -264,3 +264,38 @@ These seven pages extend the content inventory from 94 to **101 published conten
 The existing broad API-integration query cluster remains assigned to Tech Article 11. Do not retarget it through this batch. Review Search Console query-to-page data before changing targets. No keyword volumes, difficulty scores, live Google People Also Ask placements or ranking forecasts are claimed.
 
 For competitor/reference samples, semantic terms, five conversational question targets per topic, content gaps, original resource ideas and the linking plan, see [the 24 November research brief](seo-research-brief-2026-11-24.md). The source and indexing audit is recorded in [the 24 November site audit](seo-audit-report-2026-11-24.md).
+
+
+---
+
+## New content targets added on 27 December 2026
+
+These seven pages extend the inventory from 145 to **152 content pages**. Targets were compared with the selective map and the current article/lesson inventory. They are topic ownership notes, not claims of search volume or keyword difficulty.
+
+| Section | New page | Primary target | Supporting cluster |
+|---|---|---|---|
+| Tech & SaaS | [SaaS Release Management](articles/tech/tech-article-30.html) | SaaS release management | release readiness; staged rollout; release notes; feature flags; rollback criteria; customer communication |
+| Cybersecurity | [Endpoint Security for Small Businesses](articles/cybersecurity/cyber-article-27.html) | endpoint security for small businesses | endpoint detection and response; device inventory; endpoint monitoring; alert triage; device baseline |
+| B2B Solutions | [B2B Customer Data Migration](articles/b2b/b2b-article-27.html) | B2B customer data migration | data mapping; test migration; data reconciliation; cutover planning; customer acceptance |
+| Student Hub — Technology | [Software Development Life Cycle](student-hub/technology/technology-lesson-17.html) | software development life cycle for beginners | SDLC stages; requirements; software design; testing; release; maintenance |
+| Student Hub — Cybersecurity | [Device Encryption for Students](student-hub/cybersecurity/cybersecurity-lesson-17.html) | device encryption for students | full-disk encryption; BitLocker; FileVault; recovery key; data at rest |
+| Student Hub — Business | [Business Budgeting Basics](student-hub/business/business-lesson-17.html) | business budgeting basics | fixed costs; variable costs; budget assumptions; planned versus actual; expense review |
+| Student Hub — Digital Skills | [Cloud File Sharing for Students](student-hub/digital-skills/digital-skills-lesson-17.html) | cloud file sharing for students | viewer/commenter/editor; link audience; inherited permissions; version history; safe sharing |
+
+### Overlap checks
+
+- SaaS release management covers the governance around readiness, rollout decisions, rollback triggers and customer communication. It complements, rather than repeats, the zero-downtime deployment article, which focuses on deployment approaches.
+- Endpoint security covers device inventory, baseline protection, EDR coverage and alert response. It is distinct from vulnerability management and security logging, which cover exposure prioritisation and log collection respectively.
+- B2B customer data migration is an implementation project for moving and validating customer records in a destination system. It differs from SaaS data portability, which focuses on exporting data during a provider exit.
+- The SDLC lesson explains the end-to-end lifecycle; the existing software-testing lesson covers testing concepts in greater detail.
+- Device encryption focuses on protecting stored data and handling recovery keys; it does not duplicate password, MFA or safe-browsing lessons.
+- Business budgeting covers planned income and costs and compares them with actual results. Cash flow forecasting continues to cover the timing of receipts and payments.
+- Cloud file sharing focuses on access levels, link audiences and permission inheritance, while the earlier file-management lesson focuses on folder structure, naming and versions.
+
+### Existing title-intent correction
+
+The earlier Business Lesson 11 and Lesson 15 both used the same cash-flow-forecasting title and substantially overlapping beginner intent. Lesson 11 remains the foundational cash-flow forecast lesson. Lesson 15 has been retitled and refocused on **cash flow variance analysis**, with forecast-versus-actual examples and variance explanations. Its original publication date is retained; its modified date is updated to 27 December 2026.
+
+### Current audit limitations
+
+This source audit verifies the repository HTML, sitemap entries and internal page metadata. It does not provide Google Search Console indexing decisions, live rank data, backlink metrics, PageSpeed/Core Web Vitals measurements or a full browser crawl of every external destination. Review Search Console query-to-page data before changing page targeting; no keyword volumes or difficulty scores are claimed.
