@@ -30,9 +30,8 @@
     if (!loaded || !Number.isFinite(video.duration) || video.duration <= 0) return;
 
     const sectionTop = section.getBoundingClientRect().top;
-    const stageTop = Number.parseFloat(window.getComputedStyle(stage).top) || 0;
     const scrollDistance = Math.max(1, section.offsetHeight - stage.offsetHeight);
-    const progress = clamp((stageTop - sectionTop) / scrollDistance, 0, 1);
+    const progress = clamp(-sectionTop / scrollDistance, 0, 1);
     const targetTime = progress * video.duration;
 
     if (video.seeking) {
