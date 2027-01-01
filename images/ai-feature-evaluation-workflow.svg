@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="svg-title svg-desc">
+  <title id="svg-title">AI feature evaluation workflow</title>
+  <desc id="svg-desc">Five connected stages: define the user task, build a representative test set, score and review results, apply release gates, and monitor production.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#edf4ff"/>
+      <stop offset="1" stop-color="#e8eef7"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2563eb"/>
+      <stop offset="1" stop-color="#0f766e"/>
+    </linearGradient>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#64748b"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="675" rx="32" fill="url(#bg)"/>
+  <text x="72" y="92" fill="#10233f" font-family="Arial, sans-serif" font-size="34" font-weight="700">Evaluate the whole AI feature</text>
+  <text x="72" y="132" fill="#52657f" font-family="Arial, sans-serif" font-size="20">A repeatable product-quality loop, not a one-time model score</text>
+  <g font-family="Arial, sans-serif">
+    <g transform="translate(60 220)">
+      <rect width="190" height="210" rx="20" fill="#ffffff" stroke="#c6d4e5" stroke-width="2"/>
+      <circle cx="34" cy="38" r="20" fill="#dbeafe"/>
+      <text x="34" y="45" text-anchor="middle" font-size="20" font-weight="700" fill="#1d4ed8">1</text>
+      <text x="22" y="92" font-size="22" font-weight="700" fill="#17345a">Define task</text>
+      <text x="22" y="128" font-size="16" fill="#52657f">User, goal, scope</text>
+      <text x="22" y="154" font-size="16" fill="#52657f">and safe fallback</text>
+    </g>
+    <g transform="translate(295 220)">
+      <rect width="190" height="210" rx="20" fill="#ffffff" stroke="#c6d4e5" stroke-width="2"/>
+      <circle cx="34" cy="38" r="20" fill="#dbeafe"/>
+      <text x="34" y="45" text-anchor="middle" font-size="20" font-weight="700" fill="#1d4ed8">2</text>
+      <text x="22" y="92" font-size="22" font-weight="700" fill="#17345a">Build test set</text>
+      <text x="22" y="128" font-size="16" fill="#52657f">Typical, edge and</text>
+      <text x="22" y="154" font-size="16" fill="#52657f">adversarial cases</text>
+    </g>
+    <g transform="translate(530 220)">
+      <rect width="190" height="210" rx="20" fill="#ffffff" stroke="#c6d4e5" stroke-width="2"/>
+      <circle cx="34" cy="38" r="20" fill="#ccfbf1"/>
+      <text x="34" y="45" text-anchor="middle" font-size="20" font-weight="700" fill="#0f766e">3</text>
+      <text x="22" y="92" font-size="22" font-weight="700" fill="#17345a">Score &amp; review</text>
+      <text x="22" y="128" font-size="16" fill="#52657f">Metrics, rubrics</text>
+      <text x="22" y="154" font-size="16" fill="#52657f">and human checks</text>
+    </g>
+    <g transform="translate(765 220)">
+      <rect width="190" height="210" rx="20" fill="#ffffff" stroke="#c6d4e5" stroke-width="2"/>
+      <circle cx="34" cy="38" r="20" fill="#dbeafe"/>
+      <text x="34" y="45" text-anchor="middle" font-size="20" font-weight="700" fill="#1d4ed8">4</text>
+      <text x="22" y="92" font-size="22" font-weight="700" fill="#17345a">Release gates</text>
+      <text x="22" y="128" font-size="16" fill="#52657f">Thresholds, fallback</text>
+      <text x="22" y="154" font-size="16" fill="#52657f">and rollback owner</text>
+    </g>
+    <g transform="translate(1000 220)">
+      <rect width="150" height="210" rx="20" fill="#ffffff" stroke="#c6d4e5" stroke-width="2"/>
+      <circle cx="34" cy="38" r="20" fill="#ccfbf1"/>
+      <text x="34" y="45" text-anchor="middle" font-size="20" font-weight="700" fill="#0f766e">5</text>
+      <text x="18" y="92" font-size="20" font-weight="700" fill="#17345a">Monitor</text>
+      <text x="18" y="128" font-size="15" fill="#52657f">Feedback, drift</text>
+      <text x="18" y="154" font-size="15" fill="#52657f">and new cases</text>
+    </g>
+    <path d="M252 325 H287 M487 325 H522 M722 325 H757 M957 325 H992" stroke="#64748b" stroke-width="4" fill="none" marker-end="url(#arrow)"/>
+  </g>
+  <rect x="72" y="500" width="1056" height="86" rx="18" fill="#10233f"/>
+  <rect x="72" y="500" width="9" height="86" rx="4" fill="url(#accent)"/>
+  <text x="110" y="538" fill="#ffffff" font-family="Arial, sans-serif" font-size="21" font-weight="700">Re-run evaluations whenever the product changes</text>
+  <text x="110" y="568" fill="#cbd8e8" font-family="Arial, sans-serif" font-size="17">Model • prompt • retrieval • tools • permissions • user workflow</text>
+</g>
+</svg>
