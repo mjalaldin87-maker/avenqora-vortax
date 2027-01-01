@@ -10,7 +10,7 @@
   height:clamp(500px,82svh,860px);
   min-height:500px;
   overflow:hidden;
-  background:#080d16 url("images/avenqora-homepage-film-poster.jpg") center/cover no-repeat;
+  background:#080d16 url("images/avenqora-homepage-technology-visual.svg") center/cover no-repeat;
 }
 .av-cinematic-video{
   position:absolute;
