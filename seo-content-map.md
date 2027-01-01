@@ -1,8 +1,8 @@
 # Avenqora Vortax — Existing Content Keyword Map
 
-Last reviewed: 27 December 2026
+Last reviewed: 1 January 2027
 
-This is a **selective SEO keyword map**, not the complete live-site inventory. Some legacy rows cover only an earlier subset of articles and lessons; use [sitemap.xml](https://avenqoravortax.com/sitemap.xml) as the source of truth for all published URLs. As of 27 December 2026, the site contains 84 editorial articles and 68 Student Hub lessons (152 content pages). Each mapped page has one primary search intent to protect; supporting phrases are topical variations, not claims of search volume. Do not add keywords mechanically. Check Search Console query-to-page data before changing a page's target.
+This is a **selective SEO keyword map**, not the complete live-site inventory. Some legacy rows cover only an earlier subset of articles and lessons; use [sitemap.xml](https://avenqoravortax.com/sitemap.xml) as the source of truth for all published URLs. As of 1 January 2027, the site contains 85 editorial articles and 68 Student Hub lessons (153 content pages). Each mapped page has one primary search intent to protect; supporting phrases are topical variations, not claims of search volume. Do not add keywords mechanically. Check Search Console query-to-page data before changing a page's target.
 
 ## Tech & SaaS publication
 
@@ -299,3 +299,14 @@ The earlier Business Lesson 11 and Lesson 15 both used the same cash-flow-foreca
 ### Current audit limitations
 
 This source audit verifies the repository HTML, sitemap entries and internal page metadata. It does not provide Google Search Console indexing decisions, live rank data, backlink metrics, PageSpeed/Core Web Vitals measurements or a full browser crawl of every external destination. Review Search Console query-to-page data before changing page targeting; no keyword volumes or difficulty scores are claimed.
+
+
+---
+
+## New content target added on 1 January 2027
+
+| Section | New page | Primary target | Supporting cluster |
+|---|---|---|---|
+| Tech & SaaS | [AI Feature Evaluation for SaaS Teams](articles/tech/tech-article-31.html) | how to evaluate AI features in SaaS products | AI feature evaluation; AI evaluation dataset; LLM evaluation metrics; task-specific evals; human review; AI release gates; production evaluation |
+
+This page owns the practical product-evaluation intent: testing a SaaS AI feature with representative examples, task-specific measures, human calibration and release decisions. It is distinct from the existing AI assistant workflow article (which explains where assistants fit into SaaS processes) and the AI agent security article (which covers identity, permissions and action controls). Do not create another broad AI assistant or AI agent security guide for the same intent. Keyword phrases are topic targets, not claims of measured search volume or difficulty. Check Search Console query-to-page data before any retargeting.

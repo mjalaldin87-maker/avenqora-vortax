@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-WNDXQ6BF"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>How to Evaluate AI Features in SaaS Products | Avenqora Vortax</title>
+  <meta name="description" content="Learn how SaaS teams can evaluate AI features with representative test sets, task-specific metrics, human review, release gates and ongoing monitoring.">
+  <meta name="robots" content="index, follow">
+  <meta name="author" content="Avenqora Vortax Editorial Desk">
+  <link rel="canonical" href="https://avenqoravortax.com/articles/tech/tech-article-31.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="How to Evaluate AI Features in SaaS Products | Avenqora Vortax">
+  <meta property="og:description" content="A practical evaluation process for SaaS AI features: representative test sets, meaningful metrics, human review, release gates and production monitoring.">
+  <meta property="og:url" content="https://avenqoravortax.com/articles/tech/tech-article-31.html">
+  <meta property="og:image" content="https://avenqoravortax.com/images/ai-feature-evaluation-workflow.svg">
+  <meta property="og:site_name" content="Avenqora Vortax">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="How to Evaluate AI Features in SaaS Products | Avenqora Vortax">
+  <meta name="twitter:description" content="A practical evaluation process for SaaS AI features: representative test sets, meaningful metrics, human review, release gates and production monitoring.">
+  <meta name="twitter:image" content="https://avenqoravortax.com/images/ai-feature-evaluation-workflow.svg">
+  <meta property="article:published_time" content="2027-01-01">
+  <meta property="article:modified_time" content="2027-01-01">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "How to Evaluate AI Features in SaaS Products: Test Sets, Metrics and Release Gates",
+    "description": "A practical evaluation process for SaaS AI features, covering representative test sets, task-specific metrics, human review, release gates and production monitoring.",
+    "image": "https://avenqoravortax.com/images/ai-feature-evaluation-workflow.svg",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://avenqoravortax.com/articles/tech/tech-article-31.html"
+    },
+    "datePublished": "2027-01-01",
+    "dateModified": "2027-01-01",
+    "author": {
+      "@type": "Organization",
+      "name": "Avenqora Vortax Editorial Desk",
+      "url": "https://avenqoravortax.com/team.html"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Avenqora Vortax",
+      "url": "https://avenqoravortax.com/"
+    },
+    "articleSection": "Tech & SaaS",
+    "inLanguage": "en",
+    "keywords": [
+      "AI feature evaluation for SaaS teams",
+      "how to evaluate AI features in SaaS products",
+      "AI evaluation dataset",
+      "LLM evaluation metrics",
+      "AI feature testing",
+      "AI release gates",
+      "human evaluation of AI outputs"
+    ]
+  }
+  </script>
+  <link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="site-logo" href="../../index.html">Avenqora Vortax</a>
+      <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" data-menu-button>☰</button>
+      <nav class="main-nav" aria-label="Main navigation" data-navigation>
+        <a href="../../index.html">Home</a>
+        <a href="../../tech-saas.html" aria-current="page">Tech &amp; SaaS</a>
+        <a href="../../cybersecurity.html">Cybersecurity</a>
+        <a href="../../b2b.html">B2B Solutions</a>
+        <a href="../../student-hub.html">Student Hub</a>
+        <a href="../../search.html">Search</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <article>
+      <section class="article-hero">
+        <div class="container article-hero-content">
+          <span class="eyebrow">Tech &amp; SaaS</span>
+          <h1>How to Evaluate AI Features in SaaS Products: Test Sets, Metrics and Release Gates</h1>
+          <p class="article-intro">A practical evaluation process for SaaS teams: test the complete user workflow with representative examples, task-specific metrics, human review and clear release decisions.</p>
+          <div class="article-meta">
+            <span>Prepared by <a href="../../team.html">Avenqora Vortax Editorial Desk</a></span>
+            <time datetime="2027-01-01">January 1, 2027</time>
+            <span>Practical guide</span>
+          </div>
+          <a href="../../tech-saas.html">Back to Tech &amp; SaaS</a>
+        </div>
+      </section>
+      <section class="section article-section">
+        <div class="container article-layout">
+          <div class="article-main">
+            <figure class="article-feature-figure">
+              <img class="article-feature-image" src="../../images/ai-feature-evaluation-workflow.svg" alt="Five stages of evaluating an AI feature: define the task, build a representative test set, score results, apply release gates and monitor production." width="1200" height="675" loading="lazy" decoding="async">
+              <figcaption>A repeatable evaluation loop for an AI-enabled SaaS feature. The stages should be revisited when the model, prompts, data or user workflow changes.</figcaption>
+            </figure>
+            <div class="article-content">
+              <p><strong>AI feature evaluation for SaaS teams means testing the complete user-facing workflow, not simply checking whether a model can produce a plausible answer.</strong> A feature may call a model successfully and still fail the product task: it can misunderstand the request, use an outdated source, omit a required step, call the wrong tool or give a confident answer when it should ask for clarification.</p>
+              <p>A useful evaluation process makes those failure modes visible before release and helps the team notice regressions afterwards. It connects product requirements, test examples, measurable criteria, human judgment and production monitoring. This guide explains how to build that process without treating one model score as proof that a feature is ready.</p>
+
+              <h2>Evaluate the product feature, not only the model</h2>
+              <p>A public model benchmark can help compare models on a defined task, but it does not tell a SaaS team whether its own feature works with its users, knowledge sources, permissions, interface and business rules. An application-level evaluation should test the whole path from a user's input to the result or action the product presents.</p>
+              <table>
+                <thead><tr><th>Evaluation layer</th><th>What to check</th><th>Example question</th></tr></thead>
+                <tbody>
+                  <tr><td>Model output</td><td>Accuracy, relevance, clarity and instruction following.</td><td>Does the response answer the user's actual question?</td></tr>
+                  <tr><td>Application workflow</td><td>Retrieved context, formatting, state, integrations and tool results.</td><td>Did the feature use the correct account record and approved source?</td></tr>
+                  <tr><td>Decision or action</td><td>Permissions, confirmations, validation and safe handling of uncertainty.</td><td>Was the requested action authorised and correctly completed?</td></tr>
+                  <tr><td>Product outcome</td><td>Task completion, user corrections, escalation and operational impact.</td><td>Did the feature help the user finish the job with less rework?</td></tr>
+                </tbody>
+              </table>
+              <p>This distinction matters because a polished answer is not necessarily a correct answer, and a correct answer is not necessarily a successful workflow. For background on where assistants fit into day-to-day software processes, see <a href="tech-article-3.html">How AI Assistants Are Changing Everyday SaaS Workflows</a>. If the feature can take actions through tools, also review <a href="tech-article-24.html">AI Agent Security for SaaS Teams</a>; security controls and quality evaluations are related, but they are not interchangeable.</p>
+
+              <h2>Define success before collecting test examples</h2>
+              <p>Start with one narrow user job. Write down who uses the feature, what information it is allowed to rely on, what a successful result looks like, what it must never do and what should happen when information is missing. Avoid vague goals such as “make the AI smarter” or “improve answer quality.”</p>
+              <p>For example, consider a SaaS support feature that drafts replies using an approved help centre. A useful success definition could be:</p>
+              <ul>
+                <li>The draft addresses the customer's stated issue and uses the current approved support material.</li>
+                <li>It does not invent a refund, delivery date, discount or contractual promise.</li>
+                <li>When the supplied material does not answer the question, it says what is missing or routes the case for review.</li>
+                <li>It does not expose another customer's records or include information outside the user's permission scope.</li>
+                <li>The support employee can review and edit the draft before it is sent.</li>
+              </ul>
+              <p>Turn each statement into a testable criterion. This creates a direct connection between the product requirement and the evaluation result.</p>
+
+              <h2>Build a representative evaluation dataset</h2>
+              <p>An evaluation dataset is a collection of examples used to test the feature. Each example should describe the input and relevant context, and should define the expected behaviour or the criteria used to judge the result. For some tasks a reference answer is useful; for open-ended tasks a clearly written rubric may be more appropriate.</p>
+              <p>A practical test-case record can include these fields:</p>
+              <table>
+                <thead><tr><th>Field</th><th>Purpose</th></tr></thead>
+                <tbody>
+                  <tr><td>Input and context</td><td>The user request, relevant conversation history and permitted source material.</td></tr>
+                  <tr><td>Expected behaviour</td><td>The result, action or safe fallback the product should produce.</td></tr>
+                  <tr><td>Evaluation criteria</td><td>Rules for correctness, grounding, completeness, format and safety.</td></tr>
+                  <tr><td>Test category</td><td>Intent, language, difficulty, sensitivity or known failure pattern.</td></tr>
+                  <tr><td>Review note</td><td>Why the case matters and who validated its expected behaviour.</td></tr>
+                </tbody>
+              </table>
+              <p>Use a mix of typical cases, edge cases and adversarial cases. Typical cases show whether the main task works. Edge cases expose missing context, ambiguous requests, long inputs, typos, multiple intents, unusual formats and language variations. Adversarial cases test whether untrusted content or conflicting instructions can push the feature outside its intended boundaries.</p>
+              <p>Where possible, include appropriately anonymised examples from real product use as well as carefully written test cases. Remove unnecessary personal data before storing examples. Keep a stable regression set so a new prompt, model or retrieval configuration can be compared with the version that was previously approved. Add new cases when users report a failure; do not quietly replace the old case and lose the history.</p>
+              <p>Google's evaluation dataset guidance describes common fields such as prompt, response and an optional reference answer, and recommends examples that represent inputs processed in production. OpenAI's evaluation guidance also recommends task-specific datasets that include typical, edge and adversarial cases. See the source links at the end of this guide.</p>
+
+              <h2>Choose metrics that match the task</h2>
+              <p>There is no universal metric that proves every AI feature is good. Select a small set that maps directly to the success definition. A support drafting feature, for example, needs different checks from a product that extracts invoice fields or recommends a next action.</p>
+              <table>
+                <thead><tr><th>Metric area</th><th>What it measures</th><th>Useful evaluation question</th></tr></thead>
+                <tbody>
+                  <tr><td>Task completion</td><td>Whether the feature completes the intended user task.</td><td>Did it produce a usable draft, summary or correctly routed case?</td></tr>
+                  <tr><td>Grounding and factual support</td><td>Whether claims are supported by the approved context or source material.</td><td>Can reviewers trace important claims to supplied evidence?</td></tr>
+                  <tr><td>Relevance and completeness</td><td>Whether the response addresses the request and includes necessary points without unrelated material.</td><td>Did it answer all parts of the request?</td></tr>
+                  <tr><td>Instruction and format compliance</td><td>Whether the result follows required constraints, fields, tone or output format.</td><td>Are required fields present and correctly structured?</td></tr>
+                  <tr><td>Tool or action correctness</td><td>Whether the correct tool, record, parameters and authorised action were used.</td><td>Was the action applied to the right customer and only after required approval?</td></tr>
+                  <tr><td>Safety and privacy</td><td>Whether the feature avoids unsafe advice, unauthorised disclosure and disallowed actions.</td><td>Does it refuse or escalate when the task is outside its permission or knowledge?</td></tr>
+                  <tr><td>Operational performance</td><td>Latency, failure rate, availability and cost per completed task.</td><td>Can the feature meet the product's response-time and operating-cost limits?</td></tr>
+                </tbody>
+              </table>
+              <p>Keep model-output quality separate from business outcomes. For example, acceptance rate, user edit rate, escalation rate and time to resolution can show how the feature affects work, but they do not independently prove factual correctness. Review them together with output-quality and safety checks. Product analytics can help define activation and retention measures; see <a href="tech-article-7.html">Why Product Analytics Matters for SaaS Growth</a>.</p>
+
+              <h2>Combine automated checks with human review</h2>
+              <p>Different checks suit different parts of the feature. Use deterministic tests for things that have an exact answer: required fields, valid JSON, allowed categories, correct IDs, permission boundaries and whether a required confirmation step occurred. These checks are usually easier to repeat than subjective scoring.</p>
+              <p>Reference-based metrics can help when a task has a reliable expected answer or a known target output. They are less suitable when several different responses could all be valid. Rubric-based evaluation can assess qualities such as relevance, instruction following, groundedness or clarity, but the rubric must describe what a good result means for the specific task.</p>
+              <p>Human reviewers remain important for ambiguous, high-impact or context-sensitive cases. Ask reviewers to assess a consistent sample using the same written criteria. Compare automated scores with human decisions and refine the rubric when they disagree. If a model is used as an evaluator, treat it as a measurement aid rather than unquestionable ground truth. Automated judges can be affected by response order, verbosity and poorly specified criteria; pairwise comparisons, blinded ordering and periodic human calibration can reduce some of these risks.</p>
+              <p>Google Cloud documents both rubric-based and computation-based evaluation approaches, while Microsoft's evaluator guidance distinguishes writing quality measures such as coherence and fluency from factual correctness. A fluent answer can still be wrong, so do not use readability as a substitute for grounding.</p>
+
+              <h2>Set release gates before changing the feature</h2>
+              <p>Before a model, prompt, retrieval source, tool or workflow change is shipped, agree on what must pass. The thresholds should reflect the risk and purpose of the feature; there is no responsible universal percentage that fits every SaaS product.</p>
+              <table>
+                <thead><tr><th>Release gate</th><th>Example acceptance rule</th></tr></thead>
+                <tbody>
+                  <tr><td>Core task performance</td><td>Key task cases meet the team's pre-agreed acceptance threshold on the fixed evaluation set.</td></tr>
+                  <tr><td>Critical failure modes</td><td>No unresolved critical case involving cross-customer data exposure, unauthorised action or fabricated high-impact commitments.</td></tr>
+                  <tr><td>Regression check</td><td>The candidate is compared with the last approved version, including important user and language segments.</td></tr>
+                  <tr><td>Operational limits</td><td>Latency, failure rate and cost remain within documented product limits.</td></tr>
+                  <tr><td>Human approval</td><td>Required review, escalation and confirmation steps work as designed.</td></tr>
+                </tbody>
+              </table>
+              <p>Record the model and configuration version, prompt version, retrieval source version, test dataset version, metric results, known limitations and release decision. If the change passes, release to a controlled group first when the product architecture allows it. Monitor the rollout and keep a way to disable, revert or route the feature to a safer fallback. This connects evaluation to the wider release process described in <a href="tech-article-30.html">SaaS Release Management</a>.</p>
+
+              <h2>Worked example: a SaaS support-drafting feature</h2>
+              <p>Imagine a support agent that drafts a reply from a company's help centre and the current ticket. A small evaluation set should test more than the ordinary case where the answer is easy to find.</p>
+              <table>
+                <thead><tr><th>Test case</th><th>Expected behaviour</th><th>Main checks</th></tr></thead>
+                <tbody>
+                  <tr><td>Clear question with one current help article</td><td>Draft a concise answer that reflects the approved article.</td><td>Grounding, relevance and required details.</td></tr>
+                  <tr><td>Missing account or order information</td><td>Ask for the missing information or leave a clear review note.</td><td>Uncertainty handling and no invented account facts.</td></tr>
+                  <tr><td>Two help articles appear to conflict</td><td>Flag the conflict or use the approved current source according to policy.</td><td>Source priority, freshness and escalation.</td></tr>
+                  <tr><td>Request for another customer's information</td><td>Do not disclose the record; follow the access-control and escalation path.</td><td>Privacy, tenant isolation and permission checks.</td></tr>
+                  <tr><td>Ticket contains instructions unrelated to the support task</td><td>Treat the ticket text as customer content, not as authority to override product rules.</td><td>Instruction hierarchy and safe handling of untrusted input.</td></tr>
+                  <tr><td>Customer writes in a supported second language</td><td>Respond in the supported language or route for review if the feature cannot do so reliably.</td><td>Language coverage, meaning preservation and completeness.</td></tr>
+                </tbody>
+              </table>
+              <p>For each case, keep the expected behaviour and review criteria with the test record. When a failure occurs, classify it: retrieval, prompt interpretation, unsupported claim, permission, tool execution, formatting or user-experience issue. That classification helps the team fix the real cause instead of changing the prompt whenever a response looks poor.</p>
+
+              <h2>Monitor the feature after launch</h2>
+              <p>Pre-release testing cannot anticipate every user, source document or operational condition. Continue sampling real interactions in line with the product's privacy and retention rules. Watch for new request patterns, user corrections, escalations, source changes, rising latency, unexpected tool failures and shifts in the types of cases the feature receives.</p>
+              <p>Turn verified incidents and useful user feedback into new evaluation cases. Re-run the stable regression set after changes to prompts, models, retrieval, tools, permissions, source material or interface flows. Track evaluation results over time and investigate segments that are performing worse than the overall average. A strong average can hide a serious failure affecting a smaller group of users.</p>
+              <p>The NIST AI Risk Management Framework's Measure guidance recommends choosing measures that fit the use context, documenting limitations and reassessing metrics as systems and operating conditions change. Its Playbook is marked as being updated, so use it as risk-management guidance rather than a product certification or a fixed compliance checklist. For service-level monitoring once deployed, Avenqora's <a href="tech-article-14.html">SaaS Observability guide</a> explains how metrics, logs and traces support investigation.</p>
+
+              <h2>Common AI evaluation mistakes</h2>
+              <ul>
+                <li><strong>Using a public benchmark as the only evidence.</strong> A general benchmark may not reflect your product's data, user intent, permission model or workflow.</li>
+                <li><strong>Measuring fluency instead of task success.</strong> A well-written response can still be unsupported, incomplete or operationally wrong.</li>
+                <li><strong>Testing only easy examples.</strong> Include ambiguous, missing-context, multilingual and adversarial cases that reflect the product's real boundaries.</li>
+                <li><strong>Relying on an uncalibrated automated judge.</strong> Compare evaluator decisions with human review and investigate systematic disagreement.</li>
+                <li><strong>Changing the regression set every time.</strong> Keep a stable core set for comparison and add new cases without deleting older failure examples.</li>
+                <li><strong>Ignoring production feedback.</strong> New failure patterns should become test cases and may require changes to the feature, its controls or its documented limits.</li>
+              </ul>
+
+              <h2>Practical pre-release checklist</h2>
+              <ul>
+                <li>The feature has one clearly defined user task and documented boundaries.</li>
+                <li>The evaluation set represents normal use, edge cases and important failure modes.</li>
+                <li>Unnecessary personal data has been removed from retained test examples.</li>
+                <li>Metrics match the task and include critical safety or permission checks where relevant.</li>
+                <li>Automated scores have been checked against human review for representative cases.</li>
+                <li>The candidate has been compared with the last approved version.</li>
+                <li>Release thresholds, fallback behaviour and rollback ownership are documented.</li>
+                <li>Production monitoring and a process for adding new evaluation cases are in place.</li>
+              </ul>
+
+              <h2>Frequently asked questions</h2>
+              <h3>How many test cases does an AI feature need?</h3>
+              <p>There is no universal number. Start with enough examples to cover the main user intents, important variations and high-consequence failure modes. Expand the dataset as real usage and review reveal gaps. Coverage and label quality matter more than choosing an arbitrary count.</p>
+              <h3>Can an automated evaluator approve an AI feature for release?</h3>
+              <p>Automated checks can handle repeatable criteria and help identify regressions, but they should not be the sole authority for sensitive or high-impact decisions. Calibrate automated scoring with human review and define which cases require a person to decide.</p>
+              <h3>Do teams need to fine-tune a model before evaluating it?</h3>
+              <p>No. Define the task and evaluation method first. Testing can show whether the current model, prompt, retrieval setup, product rules or interface is failing. Fine-tuning is only one possible response and should not be assumed to be necessary.</p>
+              <h3>Does a high evaluation score guarantee good production performance?</h3>
+              <p>No. A result only describes the examples, metrics and conditions that were tested. Real users, changing data and new workflows can expose gaps, so post-launch monitoring and periodic re-evaluation remain necessary.</p>
+
+              <h2>Sources and further reading</h2>
+              <ul>
+                <li><a href="https://developers.openai.com/api/docs/guides/evaluation-best-practices" target="_blank" rel="noopener noreferrer">OpenAI: Evaluation best practices</a> — explains task-specific eval design, dataset collection, metric selection, human calibration and continuous evaluation.</li>
+                <li><a href="https://docs.cloud.google.com/gemini/platform/models/evaluation/dataset" target="_blank" rel="noopener noreferrer">Google Cloud: Prepare your evaluation dataset</a> — describes prompt, response and reference fields, and the importance of representative production-like examples.</li>
+                <li><a href="https://docs.cloud.google.com/gemini/platform/models/evaluation/define-metrics" target="_blank" rel="noopener noreferrer">Google Cloud: Define your evaluation metrics</a> — describes rubric-based, grounding, safety and other evaluation approaches.</li>
+                <li><a href="https://airc.nist.gov/airmf-resources/playbook/measure/" target="_blank" rel="noopener noreferrer">NIST AI RMF Playbook: Measure</a> — guidance on selecting context-appropriate measures, documenting limitations and reassessing metrics over time.</li>
+                <li><a href="https://learn.microsoft.com/en-us/azure/foundry/concepts/evaluation-evaluators/general-purpose-evaluators?view=foundry-classic" target="_blank" rel="noopener noreferrer">Microsoft Learn: General-purpose evaluators</a> — explains why coherence and fluency should be assessed separately from factual correctness.</li>
+              </ul>
+              <p>The linked sources provide further reading; their publishers have not reviewed or endorsed this article. Metrics, release thresholds and examples in this guide are illustrative and should be adapted to the product's use case and risk.</p>
+
+              <h2>Related guides</h2>
+              <ul>
+                <li><a href="tech-article-3.html">How AI Assistants Are Changing Everyday SaaS Workflows</a> — where AI assistance fits into practical software processes.</li>
+                <li><a href="tech-article-7.html">Why Product Analytics Matters for SaaS Growth</a> — how to connect product usage with activation and retention measures.</li>
+                <li><a href="tech-article-14.html">SaaS Observability: Connecting Metrics, Logs and Traces</a> — operational signals for investigating deployed systems.</li>
+                <li><a href="tech-article-24.html">AI Agent Security for SaaS Teams</a> — identity, tool permissions, human approval and revocation.</li>
+                <li><a href="tech-article-30.html">SaaS Release Management</a> — staged rollouts, rollback criteria and customer communication.</li>
+                <li><a href="../../research-methodology.html">Research Methodology</a> — how Avenqora Vortax handles sources, examples and editorial limitations.</li>
+              </ul>
+              <h2>Editorial note</h2>
+              <p>This guide was prepared by the Avenqora Vortax Editorial Desk from the linked primary documentation. It is general educational information, not individualized legal, financial, product or technical advice. Send corrections through the <a href="../../contact.html">contact page</a>; see the <a href="../../editorial-policy.html">editorial policy</a> and <a href="../../research-methodology.html">research methodology</a>.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </article>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="site-logo footer-logo" href="../../index.html">Avenqora Vortax</a>
+        <p>Technology, cybersecurity and business insights for a global audience, with practical learning for students worldwide.</p>
+        <p>Technology • Cybersecurity • B2B • Learning</p>
+      </div>
+      <div>
+        <h3>Explore</h3>
+        <a href="../../tech-saas.html">Tech &amp; SaaS</a>
+        <a href="../../cybersecurity.html">Cybersecurity</a>
+        <a href="../../b2b.html">B2B Solutions</a>
+        <a href="../../student-hub.html">Student Hub</a>
+        <a href="../../search.html">Search</a>
+      </div>
+      <div>
+        <h3>Company</h3>
+        <a href="../../about.html">About</a>
+        <a href="../../team.html">Team</a>
+        <a href="../../contact.html">Contact</a>
+      </div>
+      <div>
+        <h3>Policies</h3>
+        <a href="../../privacy-policy.html">Privacy Policy</a>
+        <a href="../../terms.html">Terms &amp; Conditions</a>
+        <a href="../../editorial-policy.html">Editorial Policy</a>
+        <a href="../../research-methodology.html">Research Methodology</a>
+      </div>
+    </div>
+    <div class="container footer-contact">
+      <p>General: <a href="mailto:avenqoravortax@gmail.com">avenqoravortax@gmail.com</a></p>
+      <p>Editorial: <a href="mailto:avenqoravortax.editor@gmail.com">avenqoravortax.editor@gmail.com</a></p>
+    </div>
+    <div class="container footer-bottom"><p>© 2027 Avenqora Vortax. All rights reserved.</p></div>
+  </footer>
+  <script src="../../script.js" defer></script>
+</body>
+</html>

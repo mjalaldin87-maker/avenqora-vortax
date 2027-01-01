@@ -11,7 +11,11 @@
 - [Student Hub](https://avenqoravortax.com/student-hub.html): Introductory lessons in technology, cybersecurity, business and digital skills.
 - [Search](https://avenqoravortax.com/search.html): Search published articles and lessons.
 
-## Recent additions — 27 December 2026
+## Recent additions — 1 January 2027
+
+- [How to Evaluate AI Features in SaaS Products](https://avenqoravortax.com/articles/tech/tech-article-31.html): Build representative test sets, choose task-specific metrics, calibrate human review, define release gates and monitor AI-enabled SaaS features.
+
+## Earlier additions — 27 December 2026
 
 - [SaaS Release Management](https://avenqoravortax.com/articles/tech/tech-article-30.html): Release readiness, staged rollout, rollback criteria and customer communication.
 - [Endpoint Security for Small Businesses](https://avenqoravortax.com/articles/cybersecurity/cyber-article-27.html): Device inventory, endpoint detection and response, and alert triage.
@@ -21,7 +25,7 @@
 - [Business Budgeting Basics](https://avenqoravortax.com/student-hub/business/business-lesson-17.html): Planning costs and comparing budget with actual results.
 - [Cloud File Sharing for Students](https://avenqoravortax.com/student-hub/digital-skills/digital-skills-lesson-17.html): Permissions, link audiences and version history.
 
-The repository sitemap lists 84 editorial articles and 68 Student Hub lessons (152 content pages) as of this update.
+The repository sitemap lists 85 editorial articles and 68 Student Hub lessons (153 content pages) as of this update.
 
 ## Editorial information
 
