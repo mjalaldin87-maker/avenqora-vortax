@@ -1,0 +1,157 @@
+/* Avenqora Vortax homepage cinematic scroll section */
+.av-cinematic-scroll{
+  position:relative;
+  isolation:isolate;
+  background:#080d16;
+  color:#f7f9ff;
+}
+.av-cinematic-stage{
+  position:relative;
+  height:clamp(500px,82svh,860px);
+  min-height:500px;
+  overflow:hidden;
+  background:#080d16 url("images/avenqora-homepage-film-poster.jpg") center/cover no-repeat;
+}
+.av-cinematic-video{
+  position:absolute;
+  inset:0;
+  display:block;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  object-position:center;
+}
+.av-cinematic-overlay{
+  position:absolute;
+  inset:0;
+  pointer-events:none;
+  background:
+    linear-gradient(90deg,rgba(3,7,14,.91) 0%,rgba(3,7,14,.70) 44%,rgba(3,7,14,.24) 100%),
+    linear-gradient(0deg,rgba(3,7,14,.54) 0%,transparent 42%,rgba(3,7,14,.14) 100%);
+}
+.av-cinematic-content{
+  position:relative;
+  z-index:2;
+  display:flex;
+  align-items:center;
+  min-height:inherit;
+  height:100%;
+  padding-top:clamp(64px,10vh,120px);
+  padding-bottom:clamp(78px,11vh,130px);
+}
+.av-cinematic-copy{
+  width:min(740px,76%);
+  padding:clamp(10px,2vw,24px) 0;
+}
+.av-cinematic-kicker{
+  display:inline-block;
+  margin:0 0 18px;
+  color:#b9d5ff;
+  font-size:.76rem;
+  font-weight:800;
+  letter-spacing:.17em;
+  line-height:1.5;
+}
+.av-cinematic-copy h2{
+  max-width:14ch;
+  margin:0;
+  color:#fff;
+  font-size:clamp(2.35rem,5.4vw,5rem);
+  font-weight:850;
+  letter-spacing:-.055em;
+  line-height:.99;
+  text-wrap:balance;
+}
+.av-cinematic-copy p{
+  max-width:58ch;
+  margin:24px 0 0;
+  color:rgba(239,244,255,.87);
+  font-size:clamp(1rem,1.35vw,1.16rem);
+  line-height:1.75;
+}
+.av-cinematic-actions{
+  display:flex;
+  flex-wrap:wrap;
+  gap:13px;
+  margin-top:30px;
+}
+.av-cinematic-actions .button{
+  width:auto;
+  min-width:174px;
+}
+.av-cinematic-scroll-cue{
+  position:absolute;
+  left:50%;
+  bottom:25px;
+  display:flex;
+  align-items:center;
+  gap:12px;
+  transform:translateX(-50%);
+  color:rgba(242,246,255,.82);
+  font-size:.66rem;
+  font-weight:800;
+  letter-spacing:.19em;
+  white-space:nowrap;
+}
+.av-cinematic-scroll-cue i{
+  position:relative;
+  display:block;
+  width:48px;
+  height:1px;
+  overflow:hidden;
+  background:rgba(255,255,255,.35);
+}
+.av-cinematic-scroll-cue i::after{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:#fff;
+  transform:translateX(-100%);
+  animation:av-cinematic-cue 1.8s ease-in-out infinite;
+}
+@keyframes av-cinematic-cue{
+  0%{transform:translateX(-100%)}
+  65%,100%{transform:translateX(100%)}
+}
+/* The long track is enabled only when scroll-scrubbing can actually run. */
+.av-cinematic-scroll.is-scroll-ready{
+  height:240vh;
+  height:240svh;
+}
+.av-cinematic-scroll.is-scroll-ready .av-cinematic-stage{
+  position:sticky;
+  top:82px;
+  height:calc(100vh - 82px);
+  height:calc(100svh - 82px);
+  min-height:480px;
+}
+@media(max-width:800px){
+  .av-cinematic-stage{height:clamp(500px,78svh,760px)}
+  .av-cinematic-copy{width:min(690px,92%)}
+  .av-cinematic-overlay{
+    background:
+      linear-gradient(90deg,rgba(3,7,14,.80),rgba(3,7,14,.46)),
+      linear-gradient(0deg,rgba(3,7,14,.65),transparent 65%);
+  }
+  .av-cinematic-scroll.is-scroll-ready .av-cinematic-stage{
+    top:68px;
+    height:calc(100vh - 68px);
+    height:calc(100svh - 68px);
+  }
+}
+@media(max-width:560px){
+  .av-cinematic-stage{height:clamp(500px,78svh,720px);min-height:500px}
+  .av-cinematic-content{padding-top:54px;padding-bottom:88px}
+  .av-cinematic-copy{width:100%}
+  .av-cinematic-kicker{max-width:28ch;font-size:.68rem;letter-spacing:.13em}
+  .av-cinematic-copy h2{max-width:12ch;font-size:clamp(2.45rem,12.5vw,3.6rem)}
+  .av-cinematic-copy p{max-width:42ch;margin-top:18px;font-size:.98rem}
+  .av-cinematic-actions{align-items:stretch;flex-direction:column;margin-top:24px}
+  .av-cinematic-actions .button{width:100%}
+  .av-cinematic-scroll-cue{bottom:19px;font-size:.58rem;letter-spacing:.14em}
+}
+@media(prefers-reduced-motion:reduce){
+  .av-cinematic-scroll.is-scroll-ready{height:auto}
+  .av-cinematic-scroll.is-scroll-ready .av-cinematic-stage{position:relative;top:auto;height:clamp(500px,78svh,860px)}
+  .av-cinematic-scroll-cue i::after{animation:none;transform:none}
+}
